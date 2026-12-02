@@ -26,6 +26,12 @@ npx skills add bibimoni/skill-set --global   # install for all projects
 | `wait-what` | Re-pitch a message that didn't land | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what) |
 | `writing-great-skills` | Write and refine agent skills | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/1fc6573~1/skills/productivity/writing-great-skills) (since renamed `writing-for-agents`) |
 | `guideme` | Get a step-by-step guide to a change so you write the code yourself | [Semyon Sinchenko](https://github.com/SemyonSinchenko) | [SemyonSinchenko/sem-skills](https://github.com/SemyonSinchenko/sem-skills/tree/main/guideme) |
+| `ponytail` | Lazy senior dev mode: the smallest change that fully solves the task | [Dietrich Gebert](https://github.com/DietrichGebert) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail) |
+| `ponytail-review` | Review a change for bugs, security, load, missing tests, speed and bloat | [Dietrich Gebert](https://github.com/DietrichGebert) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-review) |
+| `ponytail-audit` | The same quality review for a whole repo, ranked | [Dietrich Gebert](https://github.com/DietrichGebert) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-audit) |
+| `ponytail-debt` | List every `shortcut:` comment as a debt ledger | [Dietrich Gebert](https://github.com/DietrichGebert) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-debt) |
+| `ponytail-gain` | Show ponytail's measured benchmark savings | [Dietrich Gebert](https://github.com/DietrichGebert) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-gain) |
+| `ponytail-help` | Quick reference for ponytail levels and commands | [Dietrich Gebert](https://github.com/DietrichGebert) | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail/tree/main/skills/ponytail-help) |
 | `pi-handoff` | Hand work to a pi agent in another Herdr pane | [bibimoni](https://github.com/bibimoni) | [bibimoni/pi-handoff](https://github.com/bibimoni/pi-handoff) |
 
 ## Pi extensions
@@ -45,6 +51,7 @@ The block message points at `bg_run` and friends, which come from [`pi-backgroun
 ## Credits
 
 - **[Matt Pocock](https://github.com/mattpocock)** wrote 12 of these skills, copied unchanged from [mattpocock/skills](https://github.com/mattpocock/skills) (snapshot as installed via skills.sh, 2026). They are MIT licensed; the original license and copyright notice are kept in [`licenses/mattpocock-skills.LICENSE`](licenses/mattpocock-skills.LICENSE). Go star his repo and get the latest versions there.
+- **[Dietrich Gebert](https://github.com/DietrichGebert)** wrote the 6 `ponytail*` skills, copied unchanged from [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) (npm `@dietrichgebert/ponytail` 5.3.3). They are MIT licensed; the original license and copyright notice are kept in [`licenses/ponytail.LICENSE`](licenses/ponytail.LICENSE). The full ponytail plugin also has hooks and a status band; install it from his repo to get those.
 - **[Semyon Sinchenko](https://github.com/SemyonSinchenko)** wrote `guideme`, copied unchanged from [SemyonSinchenko/sem-skills](https://github.com/SemyonSinchenko/sem-skills). It is licensed under GPL-3.0, not MIT; the full license is kept in [`licenses/sem-skills.LICENSE`](licenses/sem-skills.LICENSE), and it stays under GPL-3.0 wherever you copy it.
 - **[bibimoni](https://github.com/bibimoni)** wrote `pi-handoff` and the `no-sleep-timeout` pi extension.
 
