@@ -24,7 +24,7 @@ npx skills add bibimoni/skill-set --global   # install for all projects
 | `to-spec` | Turn the conversation into a spec on the issue tracker | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec) |
 | `to-tickets` | Break a plan into tracer-bullet tickets | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets) |
 | `wait-what` | Re-pitch a message that didn't land | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what) |
-| `writing-great-skills` | Write and refine agent skills | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-great-skills) |
+| `writing-great-skills` | Write and refine agent skills | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/1fc6573~1/skills/productivity/writing-great-skills) (since renamed `writing-for-agents`) |
 | `pi-handoff` | Hand work to a pi agent in another Herdr pane | [bibimoni](https://github.com/bibimoni) | [bibimoni/pi-handoff](https://github.com/bibimoni/pi-handoff) |
 
 ## Credits
