@@ -1,0 +1,37 @@
+# skill-set
+
+The agent skills I actually use, in one place. Works with Claude Code, pi, Codex and any agent that reads `SKILL.md` skills.
+
+## Install
+
+```bash
+npx skills add bibimoni/skill-set            # pick skills interactively
+npx skills add bibimoni/skill-set --global   # install for all projects
+```
+
+## Skills
+
+| Skill | What it's for | Creator | Upstream |
+| --- | --- | --- | --- |
+| `grill-me` | Get grilled on a plan or idea | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/grill-me) |
+| `grilling` | Stress-test a plan or decision | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling) |
+| `grill-with-docs` | Grilling that also writes ADRs and a glossary | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/grill-with-docs) |
+| `implement` | Implement work from a spec or tickets | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement) |
+| `implement-spec` | Implement the output of `to-spec` and `to-tickets` | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/implement-spec) |
+| `pr` | Write a PR body | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/pr) |
+| `retro` | Run a retro on a coding session | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/retro) |
+| `to-questionnaire` | Turn an open decision into a questionnaire for someone else | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/to-questionnaire) |
+| `to-spec` | Turn the conversation into a spec on the issue tracker | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-spec) |
+| `to-tickets` | Break a plan into tracer-bullet tickets | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets) |
+| `wait-what` | Re-pitch a message that didn't land | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what) |
+| `writing-great-skills` | Write and refine agent skills | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/writing-great-skills) |
+| `pi-handoff` | Hand work to a pi agent in another Herdr pane | [bibimoni](https://github.com/bibimoni) | [bibimoni/pi-handoff](https://github.com/bibimoni/pi-handoff) |
+
+## Credits
+
+- **[Matt Pocock](https://github.com/mattpocock)** wrote 12 of these skills, copied unchanged from [mattpocock/skills](https://github.com/mattpocock/skills) (snapshot as installed via skills.sh, 2026). They are MIT licensed; the original license and copyright notice are kept in [`licenses/mattpocock-skills.LICENSE`](licenses/mattpocock-skills.LICENSE). Go star his repo and get the latest versions there.
+- **[bibimoni](https://github.com/bibimoni)** wrote `pi-handoff`.
+
+## License
+
+Each skill keeps its original creator's license. See [`LICENSE`](LICENSE) and [`licenses/`](licenses/).
