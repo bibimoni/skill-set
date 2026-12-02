@@ -1,6 +1,6 @@
 # skill-set
 
-The agent skills I actually use, in one place. Works with Claude Code, pi, Codex and any agent that reads `SKILL.md` skills.
+The agent skills and pi extensions I actually use, in one place. Works with Claude Code, pi, Codex and any agent that reads `SKILL.md` skills.
 
 ## Install
 
@@ -27,10 +27,24 @@ npx skills add bibimoni/skill-set --global   # install for all projects
 | `writing-great-skills` | Write and refine agent skills | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/1fc6573~1/skills/productivity/writing-great-skills) (since renamed `writing-for-agents`) |
 | `pi-handoff` | Hand work to a pi agent in another Herdr pane | [bibimoni](https://github.com/bibimoni) | [bibimoni/pi-handoff](https://github.com/bibimoni/pi-handoff) |
 
+## Pi extensions
+
+| Extension | What it does | Creator |
+| --- | --- | --- |
+| [`no-sleep-timeout`](extensions/no-sleep-timeout.ts) | Blocks `sleep`, `timeout`/`gtimeout` and the bash tool's `timeout` parameter in foreground bash, and tells the agent to use background tasks (`bg_run`, `bg_logs`, `bg_result`) instead | [bibimoni](https://github.com/bibimoni) |
+
+Install it in [pi](https://github.com/earendil-works/pi):
+
+```bash
+pi install git:github.com/bibimoni/skill-set
+```
+
+The block message points at `bg_run` and friends, which come from [`pi-background-tasks`](https://www.npmjs.com/package/pi-background-tasks), so install that too.
+
 ## Credits
 
 - **[Matt Pocock](https://github.com/mattpocock)** wrote 12 of these skills, copied unchanged from [mattpocock/skills](https://github.com/mattpocock/skills) (snapshot as installed via skills.sh, 2026). They are MIT licensed; the original license and copyright notice are kept in [`licenses/mattpocock-skills.LICENSE`](licenses/mattpocock-skills.LICENSE). Go star his repo and get the latest versions there.
-- **[bibimoni](https://github.com/bibimoni)** wrote `pi-handoff`.
+- **[bibimoni](https://github.com/bibimoni)** wrote `pi-handoff` and the `no-sleep-timeout` pi extension.
 
 ## License
 

@@ -1,0 +1,13 @@
+{
+  "name": "skill-set",
+  "private": true,
+  "description": "bibimoni's agent skills and pi extensions",
+  "keywords": ["pi-package", "pi-extension", "pi"],
+  "license": "MIT",
+  "pi": {
+    "extensions": ["./extensions"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*"
+  }
+}
