@@ -25,6 +25,7 @@ npx skills add bibimoni/skill-set --global   # install for all projects
 | `to-tickets` | Break a plan into tracer-bullet tickets | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/engineering/to-tickets) |
 | `wait-what` | Re-pitch a message that didn't land | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/main/skills/productivity/wait-what) |
 | `writing-great-skills` | Write and refine agent skills | [Matt Pocock](https://github.com/mattpocock) | [mattpocock/skills](https://github.com/mattpocock/skills/tree/1fc6573~1/skills/productivity/writing-great-skills) (since renamed `writing-for-agents`) |
+| `guideme` | Get a step-by-step guide to a change so you write the code yourself | [Semyon Sinchenko](https://github.com/SemyonSinchenko) | [SemyonSinchenko/sem-skills](https://github.com/SemyonSinchenko/sem-skills/tree/main/guideme) |
 | `pi-handoff` | Hand work to a pi agent in another Herdr pane | [bibimoni](https://github.com/bibimoni) | [bibimoni/pi-handoff](https://github.com/bibimoni/pi-handoff) |
 
 ## Pi extensions
@@ -44,6 +45,7 @@ The block message points at `bg_run` and friends, which come from [`pi-backgroun
 ## Credits
 
 - **[Matt Pocock](https://github.com/mattpocock)** wrote 12 of these skills, copied unchanged from [mattpocock/skills](https://github.com/mattpocock/skills) (snapshot as installed via skills.sh, 2026). They are MIT licensed; the original license and copyright notice are kept in [`licenses/mattpocock-skills.LICENSE`](licenses/mattpocock-skills.LICENSE). Go star his repo and get the latest versions there.
+- **[Semyon Sinchenko](https://github.com/SemyonSinchenko)** wrote `guideme`, copied unchanged from [SemyonSinchenko/sem-skills](https://github.com/SemyonSinchenko/sem-skills). It is licensed under GPL-3.0, not MIT; the full license is kept in [`licenses/sem-skills.LICENSE`](licenses/sem-skills.LICENSE), and it stays under GPL-3.0 wherever you copy it.
 - **[bibimoni](https://github.com/bibimoni)** wrote `pi-handoff` and the `no-sleep-timeout` pi extension.
 
 ## License
